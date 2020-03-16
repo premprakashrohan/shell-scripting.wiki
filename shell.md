@@ -3,6 +3,7 @@
 1. CLI is a shell
 
 ## find
+### which shell command
 echo $0
 available shells "cat /etc/shells"
 * /bin/sh
