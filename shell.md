@@ -1,8 +1,8 @@
-Like a container 
-Interfaces between users and kernels/OS
-CLI is a shell
+1. Like a container 
+1. Interfaces between users and kernels/OS
+1. CLI is a shell
 
-find
+## find
 echo $0
 available shells "cat /etc/shells"
 * /bin/sh
@@ -15,15 +15,15 @@ available shells "cat /etc/shells"
 Windows/Linux KDE GUI is a shell
 Linux sh, bash etc. is a shell
 
-**Shell scripting**
+### **Shell scripting**
 create a set of instruction with the procedure to execute on kernel.
-**Type of shells**
-Gnome
-KDE
-sh (original )
-bash(born again shell )
-c-sh and tc-sh(less famous)
-ksh( labs are using it )
+### **Type of shells**
+* Gnome
+* KDE
+* sh (original )
+* bash(born again shell )
+* c-sh and tc-sh(less famous)
+* ksh( labs are using it )
 
 
 
