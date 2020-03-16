@@ -1,0 +1,41 @@
+## Script Naming convention
+1. should be a script directory
+1. script name should identify a function
+1. the script should end with .shell/.bash
+ ## Script file Permissions
+Should have proper executable file permissions
+rwxr-xr-x
+chmod a(all)+x(executable) script-name
+eg.
+touch helloworld-script
+chmod a+x helloworld-script
+ ##  Shell script Format
+1. Define Shell like   (#!/bin/bash)
+1. Comments (# comments)
+1. Define Variables (e.g name=prem)
+1. Commands(echo,cp,grep etc)
+1. Statements (if, while, for etc.)
+
+
+`#!/bin/bash`
+`# Purpose: This is a sample script for a testing date`
+`# Date: 02/02/2020`
+`# Modification: 02/02/2020`
+`# Some more things`
+`a ='My name is Prem Prakash Rohan'`
+`echo $a`
+`date`
+`df -h`
+         `if($a -eq file )`
+         `then echo this`
+         `else`
+         `echo that`
+         `fi`
+
+
+
+
+
+
+## The sequence of script Execution
+ ## What are variables and How to create them?
