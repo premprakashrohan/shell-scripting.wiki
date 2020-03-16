@@ -25,6 +25,10 @@ create a set of instruction with the procedure to execute on kernel.
 * bash(born again shell )
 * c-sh and tc-sh(less famous)
 * ksh( labs are using it )
+### How to change different shells
+just type name ie. sh/csh
 
+### Run script
+use either absolute path (/home/script/myscript) or relative path (./myscript)
 
 
